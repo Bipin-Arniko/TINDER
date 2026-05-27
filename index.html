@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tinder User Finder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>🔍 Tinder User Finder</h1>
+            <p class="subtitle">Search for a user by person number</p>
+            
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Enter person number (e.g., 1001)" 
+                    autocomplete="off"
+                >
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <div id="result" class="result hidden">
+                <div id="notFound" class="result-message error hidden">
+                    ❌ User not found
+                </div>
+                
+                <div id="found" class="result-message success hidden">
+                    <div class="result-content">
+                        <p class="result-label">Person Number:</p>
+                        <p id="personNumber" class="result-value"></p>
+                        
+                        <p class="result-label">Country:</p>
+                        <p id="countryName" class="result-value"></p>
+                        
+                        <p class="result-label">Country Code:</p>
+                        <p id="countryCode" class="result-value code-badge"></p>
+                        
+                        <p class="status-text">✅ YES, this user is in Tinder</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sample-data">
+                <p>Sample numbers to try: 1001 - 1025</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
